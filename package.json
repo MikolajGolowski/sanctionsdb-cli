@@ -1,0 +1,34 @@
+{
+  "name": "sanctionsdb-cli",
+  "version": "1.0.0",
+  "description": "Zero-dependency local fuzzy-screening CLI for SanctionsDB (US OFAC, EU FSF, UK FCDO, UN SC commercial-use data packs).",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "sanctionsdb": "./bin/sanctionsdb.mjs"
+  },
+  "exports": {
+    ".": "./lib/matcher.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "author": "techrelis Sp. z o.o. <mikolaj@techrelis.com>",
+  "homepage": "https://sanctionsdb.packpasseu.com",
+  "keywords": [
+    "sanctions",
+    "ofac",
+    "eu-fsf",
+    "uk-fcdo",
+    "un-sanctions",
+    "watchlist",
+    "screening",
+    "fuzzy-matching",
+    "jaro-winkler",
+    "offline"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/MikolajGolowski/sanctionsdb-cli.git"
+  }
+}
